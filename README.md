@@ -23,7 +23,7 @@ npm run dev
 
 ### Enter Details
 
-![Enter Details](screenshots/enter-details.png)
+![Enter Details](screenshots/enter details.png)
 
 ### Resume Preview
 
@@ -31,4 +31,4 @@ npm run dev
 
 ### Cover Letter
 
-![Cover Letter](screenshots/cover-letter.png)
+![Cover Letter](screenshots/cover letter.png)
