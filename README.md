@@ -11,3 +11,19 @@ A multi-view React application built with Vite, JavaScript, HTML5, and CSS3 for 
 ```bash
 npm install
 npm run dev
+
+
+
+## Screenshots
+
+### Home View
+![Home View](screenshots/home.png)
+
+### Enter Details
+![Enter Details](screenshots/enter-details.png)
+
+### Resume Preview
+![Resume Preview](screenshots/preview.png)
+
+### Cover Letter
+![Cover Letter](screenshots/cover-letter.png)
